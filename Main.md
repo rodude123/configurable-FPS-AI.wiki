@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This is where everything you need to know about the package can be found. Currently this only works with zombie type games and can only be configured with animations for now.
+This is where everything you need to know about the package can be found. Currently, this only works with zombie type games and can only be configured with animations for now.
 
 ## Installation
 
@@ -18,6 +18,6 @@ This is where everything you need to know about the package can be found. Curren
 
 5. It should then appear under `Rohit Pai` ![image](https://user-images.githubusercontent.com/10896262/161180417-0a24ba31-51fb-465e-9187-aa6a1b4ec718.png)
 
-6. From here you can now start to add it into your game or project. See the documentation for more info on how things work. For more information on how to install a package check the [unity documentation]([Unity - Manual: Adding and removing packages](https://docs.unity3d.com/Manual/upm-ui-actions.html)).
+6. From here you can now start to add it to your game or project. See the documentation for more info on how things work. For more information on how to install a package check the [unity documentation]([Unity - Manual: Adding and removing packages](https://docs.unity3d.com/Manual/upm-ui-actions.html)).
    
-   This was tested under the universal render pipeline
+This was tested under the universal render pipeline
