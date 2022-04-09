@@ -96,7 +96,8 @@ This is the number of enemies to be spawned per round. This option becomes avail
 
 ## Use Time
 
-This option becomes available when Round based is selected. Selecting these options allows the ability to pause between rounds 
+This option becomes available when Round based is selected. Selecting these options allows the ability to pause between rounds.
+
 ![use time](https://user-images.githubusercontent.com/10896262/162582889-41cde127-d353-4292-b0e4-8907245d55d9.png)
 
 ### Time Between Rounds in Seconds
