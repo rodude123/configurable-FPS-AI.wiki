@@ -80,6 +80,6 @@ To begin using the system you need to get your game/project ready.
   
 ![configuration attached](https://user-images.githubusercontent.com/10896262/162582787-cd21b028-ac18-4f4e-abba-a2e8edf74926.png)
 
-- Click the play button and if everything is configured and there are no errors, it should play.
+- Remember to bake the navmesh which is located under Window > AI > Navigation. For more information [click here](https://docs.unity3d.com/Manual/nav-BuildingNavMesh.html). Click the play button and if everything is configured and there are no errors, it should play.
 
 
