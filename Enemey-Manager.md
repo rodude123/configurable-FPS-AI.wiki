@@ -94,13 +94,33 @@ This is the number of rounds for the game. This option becomes available when Ro
 
 This is the number of enemies to be spawned per round. This option becomes available when Round based is selected.
 
-## Use Time
+## Enemies Maintained Per Round
 
-This option becomes available when Round based is selected. Selecting these options allows the ability to pause between rounds.
+![enemies maintained per round](https://user-images.githubusercontent.com/10896262/166121899-47bce0a1-05cf-4f6f-ba44-7c25bb49eb6f.png)
+
+This is the number of enemies maintained per round so how many enemies should be in your scene at one time.
+
+## Increase Enemies Per Round
+
+![image](https://user-images.githubusercontent.com/10896262/166122090-be672c2c-c024-4c46-a644-33f496ba03af.png)
+
+This option becomes available when Round based is selected. Selecting this option allows the ability to increase the number of enemies generated in a round by a certain number. 
+
+### Number to Increase Per Round
+
+![image](https://user-images.githubusercontent.com/10896262/166124113-aca7b0b2-5ed4-4532-bf55-0c34d4d46c98.png)
+
+The number of enemies to increase by per round. For example if 5 was chosen and `Enemies Per Round` is 10 then it would be as follows, Round 1 = 10, Round 2 = 15, Round 3 = 20 ...
+
+## Use Time
 
 ![use time](https://user-images.githubusercontent.com/10896262/162582889-41cde127-d353-4292-b0e4-8907245d55d9.png)
 
+This option becomes available when Round based is selected. Selecting these options allows the ability to pause between rounds.
+
 ### Time Between Rounds in Seconds
+
+![image](https://user-images.githubusercontent.com/10896262/166124082-db451bdb-237a-4dd5-8e30-62c247057e95.png)
 
 A set number of seconds can be defined to give a gap between rounds
 
